@@ -2,6 +2,8 @@ A footnote definition consists of a label, optionally preceded by up to three sp
 
 A footnote reference can be interrupted by two blank lines or any other blocks which `canInterrupt` are `true`.
 
+A footnote reference can be interrupted by another footnote reference.
+
 A footnote reference can contain only inline elements.
 
 A footnote definition can not be nested in other elements.
