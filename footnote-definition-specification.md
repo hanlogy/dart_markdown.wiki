@@ -1,6 +1,6 @@
-A footnote definition consists of a label, optionally preceded by up to three spaces of indentation, followed by a colon (:), optional spaces or tabs(including up to one line ending), followed by a note content.
+A footnote definition consists of a label, optionally preceded by up to three spaces of indentation, followed by a colon (`:`), optional spaces or tabs(including up to one line ending), followed by a note content.
 
-#### There can not be whitespaces between `]` and `:`
+#### There cannot be whitespaces between (`]`) and (`:`)
 
 ```
 Foo[^1]
@@ -8,7 +8,7 @@ Foo[^1]
 [^1] : not a note
 ```
 
-#### The whitespaces between `:` and content is optional
+#### The whitespaces between (`:`) and content is optional
 
 ```
 Foo[^1]
